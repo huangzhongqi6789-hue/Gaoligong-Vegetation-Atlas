@@ -6,7 +6,7 @@ Coding coursework: published census records, image/text retrieval, an interactiv
 
 1. Double-click `Open_Notebooks.command` to open the three notebooks in the project environment.
 2. Start with `03_Rerun_the_Process.ipynb`. Change `PLOT_ID` and `LAYER`, run the cells and inspect the new drawing, sound and source hashes.
-3. Double-click `Open_Vegetation_Website.command` to start the web app at http://127.0.0.1:8896 and request a Blender bridge. This copy uses a private `.local-runtime.json` to reuse the existing Python environment and CLIP checkpoint on this computer.
+3. Double-click `Open_Vegetation_Website.command` to start the web app at http://127.0.0.1:8896 and request a Blender bridge. The public export omits private runtime settings; configure a local environment as described below.
 4. In the web app choose **Run a process → Recompute drawing & sound**. The same Python function runs behind both interfaces. The output includes the actual run time and a new run ID.
 5. Use **Check current connections** before the live Blender portion. It checks the current bridge separately from the old saved demonstrations. Keep Blender open. The original archive, section studio, live editing and version history remain available.
 
@@ -32,7 +32,7 @@ The CLIP weights are not bundled. Put the previously downloaded `openai/clip-vit
 
 All three notebooks were re-executed cell by cell using IPython in-process execution; their visible outputs are real results. See `results/current_notebook_execution.json`. Saved Blender/agent demonstrations in notebook 02 are historical evidence. They do not prove that Blender or Ollama is currently connected.
 
-The current execution environment blocks local listening sockets. Browser operation of this updated server and the current Blender/Ollama connections must be checked after launching it normally on the computer. The old server was found stopped.
+On 5 December 2026 the updated web interface and running Blender were verified: generate, edit, capture and compare. The captured edit moved plot_GMT01_16 by +0.1 along Z (72 changed vertices; 168 unchanged), while census sources remained unchanged. See results/live_browser_verification.json. Ollama was not retested in this latest check.
 
 ## Data interpretation
 
@@ -44,6 +44,13 @@ BEST census: https://doi.org/10.6084/m9.figshare.30877097.v8 (CC BY 4.0). Taxon 
 
 ## December 7 review
 
-Prepare the student-made film (maximum 3 minutes), student-made PDF (maximum 10 pages), public GitHub scripts and publicly accessible OneDrive datasets. Put the two actual sharing links in the PDF. The film and PDF are separate from the one-minute IDW music video. Final film/PDF production is not automated here, following the tutor's instructions.
+Prepare the student-made film (maximum 3 minutes), student-made PDF (maximum 10 pages), public GitHub scripts and publicly accessible OneDrive datasets. Put the two actual sharing links in the PDF. The film and PDF are separate from the one-minute IDW music video. The student confirmed later permission for AI assistance in the film and PDF. AI assistance is disclosed; the student records the narration.
 
-The code export contains scripts, web source, notebooks and this README. The data export contains the source datasets, derived outputs, cached analysis and licences. Extract both into the same project folder to reconstruct the full project. No online publication or public sharing has been performed. Private runtime paths/tokens are omitted from those publication-preparation exports.
+The code export contains scripts, web source, notebooks and this README. The data export contains the source datasets, derived outputs, cached analysis and licences. Extract both into the same project folder to reconstruct the full project. The code is now public on GitHub and the complete data ZIP is available through OneDrive. Private runtime paths/tokens are omitted from those publication-preparation exports.
+
+## Public submission links
+
+- Code: https://github.com/huangzhongqi6789-hue/Gaoligong-Vegetation-Atlas
+- All datasets, derived outputs and licences (ZIP download): https://liveuclac-my.sharepoint.com/:f:/g/personal/ucbvhq4_ucl_ac_uk/IgC7yNGlwsCyTY7rp-KEdNMWATJ9JNxwgTulFBSDB4ehhLw
+
+Download the data ZIP from OneDrive, extract it, and place this repository's files inside the extracted `Gaoligong_Vegetation_Atlas` folder. The data folder and scripts folder must be siblings. The OneDrive link is anyone-view; anonymous access was checked on 5 December 2026.

@@ -1,0 +1,12 @@
+.runtime/
+.local-runtime.json
+.venv/
+models/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+data/
+derived/
+results/
+Presentation_*
